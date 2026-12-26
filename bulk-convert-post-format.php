@@ -215,6 +215,7 @@ function bulk_convert_post_format_sidebar() {
 			'woo-product-dropdown-widget' => array( 'Product Dropdown Widget for WooCommerce', __( 'A dropdown of WooCommerce products, by category, sorted by price, reviews or more.', 'bulk-convert-post-format' ) ),
 			'spinitron-player' => array( 'Spinitron Player', __( 'A streaming player for radio stations that use Spinitron.', 'bulk-convert-post-format' ) ),
 			'link-in-bio-report' => array( 'Link in Bio Report', __( 'Counts taps on your Instagram links page and emails a weekly report.', 'bulk-convert-post-format' ) ),
+			'accessible-restaurant-menus' => array( 'Accessible Restaurant Menus', __( 'Restaurant menus your staff can keep up to date, printed as accessible HTML.', 'bulk-convert-post-format' ) ),
 	);
 	?>
 	<div class="bcpf-sidebar">
